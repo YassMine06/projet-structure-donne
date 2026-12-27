@@ -1,0 +1,7 @@
+Le codage de Huffman est un algorithme de compression de données sans perte inventé par David Albert Huffman en 1952.
+Il repose sur l'attribution de codes binaires de longueur variable : les caractères les plus fréquents reçoivent les codes les plus courts, tandis que les caractères rares reçoivent des codes plus longs.
+Dans le cadre du module Structures de données à l'ENSET Mohammedia (filière GLSID 2), cette implémentation gère rigoureusement l'UTF-8 : les accents (é, è, à, ç, œ), les espaces, la ponctuation (« »), les apostrophes typographiques (’) et les retours à la ligne.
+Le codage de Huffman est un algorithme de compression de données sans perte inventé par David Albert Huffman en 1952.
+Il repose sur l'attribution de codes binaires de longueur variable : les caractères les plus fréquents reçoivent les codes les plus courts, tandis que les caractères rares reçoivent des codes plus longs.
+Le codage de Huffman est un algorithme de compression de données sans perte inventé par David Albert Huffman en 1952.
+Il repose sur l'attribution de codes binaires de longueur variable : les caractères les plus fréquents reçoivent les codes les plus courts, tandis que les caractères rares reçoivent des codes plus longs.

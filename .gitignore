@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Tests & caches
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Sorties temporaires / historique local
+data/output/*.huff
+data/output/*_decoded.txt
+data/output/history.json
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

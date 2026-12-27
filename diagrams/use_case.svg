@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="660" viewBox="0 0 1020 660">
+<rect width="1020" height="660" fill="#FFFFFF"/>
+<text x="510.0" y="28" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#101827">Diagramme de cas d'utilisation — HUFFMAN LAB</text>
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9" fill="none" stroke="#334155" stroke-width="1.6"/>
+  </marker>
+  <marker id="open-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+    <path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#334155" stroke-width="1.5"/>
+  </marker>
+</defs>
+<rect x="210" y="55" width="760" height="580" rx="12" fill="#F8FAFC" stroke="#101827" stroke-width="1.8"/>
+<text x="590" y="80" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#101827">Système HUFFMAN LAB (CLI &amp; Interface Streamlit)</text>
+<circle cx="95" cy="270" r="18" fill="#EFF6FF" stroke="#101827" stroke-width="2"/>
+<line x1="95" y1="288" x2="95" y2="345" stroke="#101827" stroke-width="2"/>
+<line x1="65" y1="310" x2="125" y2="310" stroke="#101827" stroke-width="2"/>
+<line x1="95" y1="345" x2="70" y2="385" stroke="#101827" stroke-width="2"/>
+<line x1="95" y1="345" x2="120" y2="385" stroke="#101827" stroke-width="2"/>
+<text x="95" y="408" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#101827">Utilisateur</text>
+<ellipse cx="400" cy="125" rx="145" ry="24" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.5"/>
+<text x="400" y="129" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#101827">UC1 : Saisir / importer texte UTF-8</text>
+<ellipse cx="770" cy="125" rx="145" ry="24" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.5"/>
+<text x="770" y="129" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#101827">UC2 : Analyser les fréquences</text>
+<ellipse cx="770" cy="225" rx="145" ry="24" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.5"/>
+<text x="770" y="229" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#101827">UC3 : Construire l'arbre (heapq)</text>
+<ellipse cx="770" cy="325" rx="145" ry="24" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.5"/>
+<text x="770" y="329" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#101827">UC4 : Visualiser l'arbre (Graphviz)</text>
+<ellipse cx="400" cy="285" rx="145" ry="24" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.5"/>
+<text x="400" y="289" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#101827">UC5 : Encoder le texte O(n)</text>
+<ellipse cx="770" cy="425" rx="145" ry="24" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.5"/>
+<text x="770" y="429" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#101827">UC6 : Comparer naïf vs optimisé</text>
+<ellipse cx="400" cy="395" rx="145" ry="24" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.5"/>
+<text x="400" y="399" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#101827">UC7 : Exporter fichier .huff v1</text>
+<ellipse cx="400" cy="505" rx="145" ry="24" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.5"/>
+<text x="400" y="509" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#101827">UC8 : Décoder un fichier .huff</text>
+<ellipse cx="770" cy="535" rx="145" ry="24" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.5"/>
+<text x="770" y="539" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#101827">UC9 : Vérifier intégrité (CRC32)</text>
+<ellipse cx="400" cy="595" rx="145" ry="24" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.5"/>
+<text x="400" y="599" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#101827">UC10 : Consulter stats &amp; historique</text>
+<line x1="128" y1="315" x2="255" y2="125" stroke="#334155" stroke-width="1.4"/>
+<line x1="128" y1="315" x2="255" y2="285" stroke="#334155" stroke-width="1.4"/>
+<line x1="128" y1="315" x2="255" y2="395" stroke="#334155" stroke-width="1.4"/>
+<line x1="128" y1="315" x2="255" y2="505" stroke="#334155" stroke-width="1.4"/>
+<line x1="128" y1="315" x2="255" y2="595" stroke="#334155" stroke-width="1.4"/>
+<line x1="770" y1="201" x2="770" y2="149" stroke="#334155" stroke-width="1.4" stroke-dasharray="6,4" marker-end="url(#arrow)"/>
+<text x="815" y="178" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#334155">&lt;&lt;include&gt;&gt;</text>
+<line x1="545" y1="285" x2="625" y2="230" stroke="#334155" stroke-width="1.4" stroke-dasharray="6,4" marker-end="url(#arrow)"/>
+<text x="585" y="245" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#334155">&lt;&lt;include&gt;&gt;</text>
+<line x1="400" y1="371" x2="400" y2="309" stroke="#334155" stroke-width="1.4" stroke-dasharray="6,4" marker-end="url(#arrow)"/>
+<text x="442" y="343" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#334155">&lt;&lt;include&gt;&gt;</text>
+<line x1="770" y1="301" x2="770" y2="249" stroke="#334155" stroke-width="1.4" stroke-dasharray="6,4" marker-end="url(#arrow)"/>
+<text x="815" y="278" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#334155">&lt;&lt;extend&gt;&gt;</text>
+<line x1="625" y1="425" x2="515" y2="302" stroke="#334155" stroke-width="1.4" stroke-dasharray="6,4" marker-end="url(#arrow)"/>
+<text x="595" y="365" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#334155">&lt;&lt;extend&gt;&gt;</text>
+<line x1="625" y1="535" x2="545" y2="510" stroke="#334155" stroke-width="1.4" stroke-dasharray="6,4" marker-end="url(#arrow)"/>
+<text x="585" y="512" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#334155">&lt;&lt;extend&gt;&gt;</text>
+</svg>

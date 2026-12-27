@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="620" viewBox="0 0 1040 620">
+<rect width="1040" height="620" fill="#FFFFFF"/>
+<text x="520.0" y="28" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#101827">Architecture générale du système — HUFFMAN LAB</text>
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9" fill="none" stroke="#334155" stroke-width="1.6"/>
+  </marker>
+  <marker id="open-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+    <path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#334155" stroke-width="1.5"/>
+  </marker>
+</defs>
+<rect x="40" y="55" width="960" height="120" rx="10" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.5"/>
+<text x="60" y="78" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#2563EB">COUCHE PRÉSENTATION</text>
+<rect x="70" y="95" width="250" height="62" rx="8" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.6"/>
+<text x="195.0" y="122.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#101827">CLI (main.py)</text>
+<text x="195.0" y="140.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#475569">analyze | compress | decompress | benchmark</text>
+<rect x="370" y="95" width="340" height="62" rx="8" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.6"/>
+<text x="540.0" y="122.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#101827">Interface Streamlit (interface/app.py)</text>
+<text x="540.0" y="140.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#475569">7 pages HUFFMAN LAB (components, utils, theme.css)</text>
+<rect x="750" y="95" width="220" height="62" rx="8" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.6"/>
+<text x="860.0" y="122.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#101827">Visualisation</text>
+<text x="860.0" y="140.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#475569">Graphviz + Plotly + Pandas</text>
+<rect x="40" y="215" width="960" height="225" rx="10" fill="#F8FAFC" stroke="#101827" stroke-width="1.6"/>
+<text x="60" y="238" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#101827">COUCHE MÉTIER — MOTEUR HUFFMAN (src/)</text>
+<rect x="330" y="252" width="380" height="56" rx="8" fill="#FFFFFF" stroke="#101827" stroke-width="1.6"/>
+<text x="520.0" y="276.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#101827">CompressionManager (compression.py)</text>
+<text x="520.0" y="294.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#475569">Orchestration + CompressionResult + CompressionStats</text>
+<rect x="65" y="350" width="175" height="68" rx="8" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.6"/>
+<text x="152.5" y="380.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#101827">FrequencyAnalyzer</text>
+<text x="152.5" y="398.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#475569">frequency.py (UTF-8)</text>
+<rect x="260" y="350" width="175" height="68" rx="8" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.6"/>
+<text x="347.5" y="380.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#101827">HuffmanTree + Node</text>
+<text x="347.5" y="398.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#475569">huffman_tree.py (heapq)</text>
+<rect x="455" y="350" width="175" height="68" rx="8" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.6"/>
+<text x="542.5" y="380.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#101827">HuffmanEncoder</text>
+<text x="542.5" y="398.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#475569">encoder.py (O(n) &amp; naïf)</text>
+<rect x="650" y="350" width="175" height="68" rx="8" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.6"/>
+<text x="737.5" y="380.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#101827">HuffmanDecoder</text>
+<text x="737.5" y="398.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#475569">decoder.py (bit à bit)</text>
+<rect x="845" y="350" width="130" height="68" rx="8" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.6"/>
+<text x="910.0" y="380.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#101827">utils.py</text>
+<text x="910.0" y="398.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#475569">uint32/64 &amp; format</text>
+<rect x="40" y="480" width="960" height="115" rx="10" fill="#F0FDF4" stroke="#16A34A" stroke-width="1.5"/>
+<text x="60" y="503" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#16A34A">COUCHE PERSISTANCE &amp; DONNÉES</text>
+<rect x="120" y="518" width="320" height="60" rx="8" fill="#FFFFFF" stroke="#16A34A" stroke-width="1.6"/>
+<text x="280.0" y="544.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#101827">FileManager (file_manager.py)</text>
+<text x="280.0" y="562.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#475569">Format binaire .huff v1 + CRC32 + historique JSON</text>
+<rect x="560" y="518" width="340" height="60" rx="8" fill="#FFFFFF" stroke="#16A34A" stroke-width="1.6"/>
+<text x="730.0" y="544.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#101827">Dépôt de données (data/)</text>
+<text x="730.0" y="562.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#475569">data/input/*.txt  |  data/output/*.huff &amp; history.json</text>
+<line x1="195" y1="157" x2="420" y2="252" stroke="#334155" stroke-width="1.4" marker-end="url(#arrow)"/>
+<line x1="540" y1="157" x2="520" y2="252" stroke="#334155" stroke-width="1.4" marker-end="url(#arrow)"/>
+<line x1="420" y1="308" x2="152" y2="350" stroke="#334155" stroke-width="1.4" marker-end="url(#arrow)"/>
+<line x1="470" y1="308" x2="347" y2="350" stroke="#334155" stroke-width="1.4" marker-end="url(#arrow)"/>
+<line x1="520" y1="308" x2="542" y2="350" stroke="#334155" stroke-width="1.4" marker-end="url(#arrow)"/>
+<line x1="590" y1="308" x2="737" y2="350" stroke="#334155" stroke-width="1.4" marker-end="url(#arrow)"/>
+<line x1="520" y1="308" x2="280" y2="518" stroke="#334155" stroke-width="1.4" marker-end="url(#arrow)"/>
+<line x1="440" y1="548" x2="560" y2="548" stroke="#334155" stroke-width="1.4" marker-end="url(#arrow)"/>
+</svg>
