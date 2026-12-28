@@ -1,66 +1,74 @@
-# Scénario vidéo de démonstration — HUFFMAN LAB (Maximum 2 minutes)
+# Scénario vidéo de démonstration — HUFFMAN LAB
 
-**Format :** Enregistrement d'écran de l'application réelle (`streamlit run interface/app.py`) avec prise de parole répartie entre les 3 membres du groupe (**MAJOCH Yassmine**, **KANBOUCH Ikram**, **BESSAR Bothayna**).
+**Durée totale estimée :** 1 min 50 s (marge de sécurité de 10 s sous la limite de 2 minutes)  
+**Format :** Enregistrement d'écran de l'application (`streamlit run interface/app.py`)  
+**Répartition :** **MAJOCH Yassmine** (32 s) · **KANBOUCH Ikram** (38 s) · **BESSAR Bothayna** (40 s)
+
+> **Préparation avant l'enregistrement :** ouvrir l'application sur le **Dashboard** et préparer les résultats du benchmark sur la page **Comparaison** afin de ne pas attendre d'exécution pendant la vidéo.
 
 ---
 
-## Séquence 1 — Introduction et présentation (0:00 – 0:15 | 15 s)
+## Séquence 1 — Introduction et présentation (0:00 – 0:14 | 14 s)
 - **Intervenante :** MAJOCH Yassmine
-- **À l'écran :** Page 1 (**Dashboard**) de *HUFFMAN LAB*.
-- **Actions :** Survol rapide des 4 cartes KPI et de l'encadré explicatif.
+- **Action à l'écran :** Rester sur la page **Dashboard** et survoler brièvement les 4 cartes KPI. *(Prévoir 2–3 s de pause visuelle)*
 - **Texte oral :**
-  > « Bonjour, nous sommes étudiantes en GLSID 2 à l'ENSET Mohammedia. Voici **HUFFMAN LAB**, notre implémentation du codage de Huffman en Python. Sans aucune bibliothèque de compression externe, notre moteur utilise une min-heap `heapq`, gère rigoureusement l'UTF-8 et produit un format binaire `.huff` vérifié par CRC32. »
+  > « Bonjour, nous sommes étudiantes en GLSID 2 à l'ENSET Mohammedia. Voici **HUFFMAN LAB**, notre application Python de compression et décompression de texte basée sur l'algorithme de Huffman. »
 
 ---
 
-## Séquence 2 — Analyse des fréquences (0:15 – 0:35 | 20 s)
+## Séquence 2 — Analyse des fréquences (0:14 – 0:32 | 18 s)
 - **Intervenante :** MAJOCH Yassmine
-- **À l'écran :** Page 2 (**Analyse du texte**).
-- **Actions :** Cliquer sur **Analyse du texte** dans la sidebar, puis charger `texte_long.txt` depuis la sidebar (ou coller l'exemple du cours) et montrer le tableau + le graphique Plotly.
+- **Action à l'écran :** Cliquer sur **Analyse du texte** dans la barre latérale, cliquer sur **Charger texte_long.txt**, puis montrer le tableau et le graphique des fréquences.
 - **Texte oral :**
-  > « Sur la page *Analyse du texte*, nous pouvons saisir un texte ou importer un fichier `.txt` UTF-8. Le module `FrequencyAnalyzer` compte chaque caractère — y compris les espaces, accents et ponctuations — et affiche la distribution triée par fréquence décroissante. »
+  > « Dans *Analyse du texte*, nous chargeons `texte_long.txt`. `FrequencyAnalyzer` compte chaque caractère — lettres, espaces, accents et ponctuation — et affiche leur distribution par fréquence décroissante. »
 
 ---
 
-## Séquence 3 — Visualisation de l'arbre de Huffman (0:35 – 0:55 | 20 s)
+## Séquence 3 — Visualisation de l'arbre de Huffman (0:32 – 0:51 | 19 s)
 - **Intervenante :** KANBOUCH Ikram
-- **À l'écran :** Page 3 (**Arbre de Huffman**).
-- **Actions :** Cliquer sur **Arbre de Huffman**, montrer le graphe Graphviz, puis sélectionner le caractère `'e'` dans la liste déroulante pour surligner son chemin.
+- **Action à l'écran :** Cliquer sur **Arbre de Huffman**, laisser le graphe s'afficher, puis sélectionner le caractère `e` dans la liste déroulante pour surligner son chemin.
 - **Texte oral :**
-  > « Dans l'onglet *Arbre de Huffman*, `HuffmanTree` fusionne les deux nœuds de poids minimal de façon déterministe grâce au tri Unicode préalable. Les branches gauches valent `0`, les droites `1`. En sélectionnant un caractère comme `e`, on visualise immédiatement son chemin et son code préfixe court. »
+  > « Sur *Arbre de Huffman*, `HuffmanTree` construit l'arbre binaire en plaçant `0` à gauche et `1` à droite. En sélectionnant `e`, nous visualisons son chemin et son code binaire. »
 
 ---
 
-## Séquence 4 — Encodage et génération du fichier `.huff` (0:55 – 1:15 | 20 s)
+## Séquence 4 — Encodage et génération du fichier `.huff` (0:51 – 1:10 | 19 s)
 - **Intervenante :** KANBOUCH Ikram
-- **À l'écran :** Page 4 (**Encodage**).
-- **Actions :** Cliquer sur **Encodage**, montrer la table des codes et le flux binaire, puis cliquer sur **Compresser et préparer le fichier .huff** et montrer le bouton de téléchargement.
+- **Action à l'écran :** Cliquer sur **Encodage**, montrer la table des codes et le flux binaire, puis cliquer sur **Compresser et préparer le fichier .huff**.
 - **Texte oral :**
-  > « Sur la page *Encodage*, `HuffmanEncoder` transforme le texte en flux binaire en temps linéaire $O(n)$ grâce à la table de correspondance. En un clic, nous générons le fichier binaire `.huff v1` contenant l'en-tête, la table des fréquences et l'empreinte CRC32, prêt au téléchargement. »
+  > « Dans *Encodage*, une fois la table des codes construite, `HuffmanEncoder` génère le flux binaire en temps linéaire $O(n)$. En un clic, nous créons le fichier `.huff` prêt au téléchargement. »
 
 ---
 
-## Séquence 5 — Décodage et vérification CRC32 (1:15 – 1:35 | 20 s)
+## Séquence 5 — Décodage et vérification CRC32 (1:10 – 1:29 | 19 s)
 - **Intervenante :** BESSAR Bothayna
-- **À l'écran :** Page 5 (**Décodage**).
-- **Actions :** Cliquer sur **Décodage**, importer le fichier `.huff` généré à l'étape précédente, montrer le bandeau vert **Intégrité vérifiée : CRC32 valide** et le texte reconstruit à l'identique.
+- **Action à l'écran :** Cliquer sur **Décodage**, importer le fichier `.huff` généré, puis montrer le bandeau vert **Intégrité vérifiée** et le texte reconstruit.
 - **Texte oral :**
-  > « Passons au *Décodage* : en important le fichier `.huff`, `FileManager` valide la signature, les métadonnées et les bits de padding, reconstruit exactement le même arbre et décode le flux bit à bit. Le contrôle CRC32 confirme une restitution 100 % sans perte. »
+  > « Passons au *Décodage* : en important le fichier `.huff`, l'application reconstruit l'arbre et décode le texte. Le contrôle CRC32 vérifie l'intégrité des données et confirme une restitution identique à l'original. »
 
 ---
 
-## Séquence 6 — Comparaison des tailles et performances (1:35 – 1:50 | 15 s)
+## Séquence 6 — Comparaison des gains (1:29 – 1:42 | 13 s)
 - **Intervenante :** BESSAR Bothayna
-- **À l'écran :** Page 6 (**Comparaison**).
-- **Actions :** Cliquer sur **Comparaison**, montrer le graphique comparatif (Original UTF-8 vs Théorique vs `.huff` réel), puis cliquer sur **Lancer le benchmark sur le texte actif**.
+- **Action à l'écran :** Cliquer sur **Comparaison**, puis montrer les cartes KPI et le graphique comparatif (avec les résultats du benchmark déjà affichés).
 - **Texte oral :**
-  > « La page *Comparaison* distingue le gain théorique du gain réel incluant les métadonnées — sur `texte_long.txt`, 45 % en théorique et 15,65 % en réel — et montre l'accélération majeure de l'encodage $O(n)$ face à la recherche naïve dans l'arbre. »
+  > « Dans *Comparaison*, on observe sur `texte_long.txt` un gain théorique de 45,08 % et un gain réel de 15,65 % avec les métadonnées. »
 
 ---
 
-## Séquence 7 — Conclusion (1:50 – 2:00 | 10 s)
+## Séquence 7 — Historique et conclusion (1:42 – 1:50 | 8 s)
 - **Intervenante :** BESSAR Bothayna
-- **À l'écran :** Page 7 (**Historique**) ou retour rapide sur le **Dashboard**.
-- **Actions :** Cliquer sur **Historique** pour montrer la trace des opérations effectuées.
+- **Action à l'écran :** Cliquer sur **Historique** pour afficher le journal des opérations effectuées.
 - **Texte oral :**
-  > « Toutes les opérations sont tracées dans l'*Historique*, et l'ensemble du projet est validé par 50 tests `pytest`. Merci pour votre attention ! »
+  > « Enfin, toutes les opérations sont enregistrées dans l'*Historique*, et l'ensemble est validé par 50 tests `pytest`. Merci ! »
+
+---
+
+## Récapitulatif de vérification
+
+| Intervenante | Séquences | Durée |
+|---|---|---|
+| **MAJOCH Yassmine** | 1 et 2 (Introduction, Analyse) | **32 s** |
+| **KANBOUCH Ikram** | 3 et 4 (Arbre, Encodage) | **38 s** |
+| **BESSAR Bothayna** | 5, 6 et 7 (Décodage, Comparaison, Conclusion) | **40 s** |
+| **Total** | **7 séquences** | **1 min 50 s (110 s)** |
