@@ -88,7 +88,13 @@ def main() -> None:
             st.rerun()
 
         st.markdown("---")
-        st.caption("ENSET Mohammedia — GLSID 2\nStructures de données (2026-2027)")
+        st.caption(
+            "ENSET Mohammedia — GLSID 2 / CCN 2\n\n"
+            "Structures de données (2026-2027)\n\n"
+            "• MAJOCH Yassmine (GLSID 2)\n"
+            "• KANBOUCH Ikram (GLSID 2)\n"
+            "• BESSAR Bothayna (CCN 2)"
+        )
 
     PAGES[st.session_state.current_page]()
 

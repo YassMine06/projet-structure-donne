@@ -1,6 +1,6 @@
 # HUFFMAN LAB — Intelligent Text Compression
 
-Système complet de compression et décompression de texte sans perte basé sur le **codage de Huffman**, réalisé dans le cadre du module **Structures de données** à l'**ENSET Mohammedia** (Filière **GLSID 2**, année universitaire **2026-2027**, encadré par **Pr. RETAL Sara**).
+Système complet de compression et décompression de texte sans perte basé sur le **codage de Huffman**, réalisé dans le cadre du module **Structures de données** à l'**ENSET Mohammedia** (Filières **GLSID 2 / CCN 2**, année universitaire **2026-2027**, encadré par **Pr. RETAL Sara**).
 
 ---
 
@@ -176,10 +176,10 @@ Résultat vérifié : **50 tests réussis** (tests unitaires, cas limites, corru
 
 ## 10. Auteurs et références
 
-**Membres du groupe (GLSID 2 — ENSET Mohammedia, 2026-2027) :**
-- **MAJOCH Yassmine**
-- **KANBOUCH Ikram**
-- **BESSAR Bothayna**
+**Membres du groupe (ENSET Mohammedia, 2026-2027) :**
+- **MAJOCH Yassmine** — GLSID 2
+- **KANBOUCH Ikram** — GLSID 2
+- **BESSAR Bothayna** — CCN 2
 
 **Encadrante :** Pr. RETAL Sara
 

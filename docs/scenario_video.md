@@ -12,7 +12,7 @@
 - **Intervenante :** MAJOCH Yassmine
 - **Action à l'écran :** Rester sur la page **Dashboard** et survoler brièvement les 4 cartes KPI. *(Prévoir 2–3 s de pause visuelle)*
 - **Texte oral :**
-  > « Bonjour, nous sommes étudiantes en GLSID 2 à l'ENSET Mohammedia. Voici **HUFFMAN LAB**, notre application Python de compression et décompression de texte basée sur l'algorithme de Huffman. »
+  > « Bonjour, nous sommes étudiantes à l'ENSET Mohammedia en GLSID 2 et CCN 2. Voici **HUFFMAN LAB**, notre application Python de compression et décompression de texte basée sur l'algorithme de Huffman. »
 
 ---
 

@@ -12,7 +12,7 @@ from src.utils import format_gain, format_ratio
 def render() -> None:
     render_page_header(
         "HUFFMAN LAB — Intelligent Text Compression",
-        "Laboratoire interactif de compression sans perte par codage de Huffman (ENSET Mohammedia — GLSID 2).",
+        "Laboratoire interactif de compression sans perte par codage de Huffman (ENSET Mohammedia — GLSID 2 / CCN 2).",
     )
 
     st.markdown(
